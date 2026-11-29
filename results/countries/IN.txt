@@ -1,7 +1,8 @@
 #profile-update-interval: 3
 #profile-title: encode:Qm9iaVZQTiDwn4eu8J+HsyBJbmRpYQ==
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?type=tcp&security=reality&fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&sni=www.cloudflare.com&encryption=none#🇮🇳 India | Contabo 2
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#🇮🇳 India | Contabo 1
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?&security=tls&fp=chrome&sni=kuruish.org&type=tcp&headerType=none&host=kuruish.org&path=%2F#🇮🇳 India | GCL 1
-vless://7c768ae5-33eb-4460-b901-cffa40948c5f@5.253.31.24:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ind.luna-nodes.com&fp=firefox&pbk=gsLmlhHyrirOHrVV1_rYiQvrrZn2nkqH7SPCYQQnpyc&sid=3ec20ac098953ce9&type=tcp&headerType=none#🇮🇳 India | Beafort Limited 1
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#🇮🇳 India | Contabo 1
+vless://591e7de6-f2dd-4ff9-ae21-8e00d5affa2a@147.93.171.8:8443?encryption=none&security=tls&sni=147-93-171-8.sslip.io&fp=firefox&alpn=http%2F1.1&type=ws&host=147-93-171-8.sslip.io&path=%2Fvpn-live#🇮🇳 India | Contabo 4
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#🇮🇳 India | Contabo 2
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?encryption=none&fp=firefox&host=xray-ikmqcro3-rapid-river-6.cloady.io&path=/c54a815e676d9acc&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&type=ws#🇮🇳 India | Contabo 3
+ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#🇮🇳 India | Linode 1
