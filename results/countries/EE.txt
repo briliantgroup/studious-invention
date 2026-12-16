@@ -1,8 +1,5 @@
 #profile-update-interval: 3
 #profile-title: encode:Qm9iaVZQTiDwn4eq8J+HqiBFc3Rvbmlh
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&allowInsecure=0&flow=xtls-rprx-vision#🇪🇪 Estonia | CDN 3
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#🇪🇪 Estonia | CDN 2
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&type=tcp&headerType=none#🇪🇪 Estonia | CDN 1
-vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#🇪🇪 Estonia | HostSlim B.V 1
-vless://63752397-93b6-4508-960e-d02af372e220@153.56.229.81:443?security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&packetEncoding=xudp&encryption=none#🇪🇪 Estonia | HostSlim B.V 2
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#🇪🇪 Estonia | Stencloud LLC 1
+vless://f4e6c89d-42e8-4a96-9a29-99645f97f755@178.130.46.77:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.netlify.com&fp=firefox&pbk=3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do&sid=a0965d38b04e#🇪🇪 Netherlands | Global Connectivity Solution... 1
