@@ -1,6 +1,7 @@
 #profile-update-interval: 3
-#profile-title: encode:Qm9iaVZQTiDwn4e38J+HuiBSdXNzaWE=
+#profile-title: encode:Qm9iaVZQTiDwn4e38J+HuiBVbmtub3du
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?security=tls&sni=smallyak.com&alpn=http%2F1.1&type=ws&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents#🇷🇺 Russia | VK Cloud Solutions 1
-trojan://4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#🇷🇺 Russia | SERV.HOST GROUP LTD 1
-vless://110bbb92-bdb1-4970-8989-7b2c6e5a1762@159.194.229.179:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=static.rutube.ru&fp=qq&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&sid=00000000#🇷🇺 Russia | Beget LLC 1
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.100:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#🇷🇺 Unknown | EDIS Infrastructure in Mosco... 1
+vless://Fluffy_VPN-IrUwcGXw@138.16.160.132:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ya.ru&fp=chrome&pbk=lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY&type=tcp&headerType=none#🇷🇺 Unknown | Hosting technology LTD 1
+vless://110bbb92-bdb1-4970-8989-7b2c6e5a1762@159.194.229.179:443?flow=xtls-rprx-vision&fp=firefox&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&security=reality&sid=00000000&sni=static.rutube.ru&type=tcp#🇷🇺 Russia | Beget LLC 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=/api/v2/events&sni=smallyak.com#🇷🇺 Russia | VK Cloud Solutions 1
