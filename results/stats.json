@@ -1,278 +1,278 @@
 {
-  "checked_at": "2026-12-26 10:39:55 UTC",
-  "total_working": 3735,
-  "avg_latency_ms": 511.6,
-  "min_latency_ms": 36,
+  "checked_at": "2026-12-26 18:05:20 UTC",
+  "total_working": 3713,
+  "avg_latency_ms": 390.3,
+  "min_latency_ms": 9,
   "avg_speed_mbps": 0,
   "speed_checked": false,
   "countries": {
     "AE": {
-      "count": 3,
-      "avg_ping_ms": 1080.0
+      "count": 1,
+      "avg_ping_ms": 600.0
     },
     "AL": {
-      "count": 4,
-      "avg_ping_ms": 568.8
+      "count": 7,
+      "avg_ping_ms": 608.7
     },
     "AR": {
-      "count": 7,
-      "avg_ping_ms": 887.1
+      "count": 6,
+      "avg_ping_ms": 709.2
     },
     "AT": {
-      "count": 42,
-      "avg_ping_ms": 642.7
+      "count": 41,
+      "avg_ping_ms": 499.9
     },
     "AU": {
-      "count": 8,
-      "avg_ping_ms": 992.0
+      "count": 7,
+      "avg_ping_ms": 679.7
     },
     "BE": {
       "count": 73,
-      "avg_ping_ms": 622.3
+      "avg_ping_ms": 379.2
     },
     "BG": {
-      "count": 13,
-      "avg_ping_ms": 821.5
+      "count": 15,
+      "avg_ping_ms": 584.7
     },
     "BR": {
-      "count": 30,
-      "avg_ping_ms": 728.6
+      "count": 28,
+      "avg_ping_ms": 668.0
     },
     "CA": {
-      "count": 110,
-      "avg_ping_ms": 231.5
+      "count": 113,
+      "avg_ping_ms": 167.5
     },
     "CH": {
-      "count": 115,
-      "avg_ping_ms": 658.1
+      "count": 125,
+      "avg_ping_ms": 556.3
     },
     "CO": {
       "count": 5,
-      "avg_ping_ms": 821.2
+      "avg_ping_ms": 439.8
     },
     "CZ": {
-      "count": 5,
-      "avg_ping_ms": 769.4
+      "count": 4,
+      "avg_ping_ms": 640.2
     },
     "DE": {
-      "count": 383,
-      "avg_ping_ms": 658.5
+      "count": 361,
+      "avg_ping_ms": 481.2
     },
     "DK": {
       "count": 4,
-      "avg_ping_ms": 789.0
+      "avg_ping_ms": 494.0
     },
     "EE": {
-      "count": 11,
-      "avg_ping_ms": 592.8
+      "count": 12,
+      "avg_ping_ms": 413.8
     },
     "EG": {
       "count": 6,
-      "avg_ping_ms": 751.5
+      "avg_ping_ms": 292.7
     },
     "ES": {
-      "count": 73,
-      "avg_ping_ms": 651.9
+      "count": 70,
+      "avg_ping_ms": 400.9
     },
     "FI": {
-      "count": 11,
-      "avg_ping_ms": 760.5
+      "count": 7,
+      "avg_ping_ms": 588.4
     },
     "FR": {
-      "count": 170,
-      "avg_ping_ms": 639.3
+      "count": 147,
+      "avg_ping_ms": 493.9
     },
     "GB": {
-      "count": 186,
-      "avg_ping_ms": 575.0
+      "count": 189,
+      "avg_ping_ms": 405.1
     },
     "GR": {
       "count": 5,
-      "avg_ping_ms": 880.6
+      "avg_ping_ms": 813.0
     },
     "HK": {
-      "count": 11,
-      "avg_ping_ms": 841.5
+      "count": 13,
+      "avg_ping_ms": 832.4
     },
     "HR": {
       "count": 6,
-      "avg_ping_ms": 783.5
+      "avg_ping_ms": 579.5
     },
     "HU": {
       "count": 5,
-      "avg_ping_ms": 794.6
+      "avg_ping_ms": 593.8
     },
     "ID": {
-      "count": 8,
-      "avg_ping_ms": 886.2
+      "count": 7,
+      "avg_ping_ms": 623.7
     },
     "IE": {
-      "count": 14,
-      "avg_ping_ms": 577.4
+      "count": 13,
+      "avg_ping_ms": 416.5
     },
     "IL": {
       "count": 7,
-      "avg_ping_ms": 720.0
+      "avg_ping_ms": 659.3
     },
     "IN": {
-      "count": 8,
-      "avg_ping_ms": 638.9
+      "count": 9,
+      "avg_ping_ms": 750.4
     },
     "IS": {
       "count": 10,
-      "avg_ping_ms": 666.2
+      "avg_ping_ms": 363.8
     },
     "IT": {
-      "count": 92,
-      "avg_ping_ms": 624.8
+      "count": 91,
+      "avg_ping_ms": 467.6
     },
     "JP": {
-      "count": 104,
-      "avg_ping_ms": 756.1
+      "count": 97,
+      "avg_ping_ms": 789.8
     },
     "KH": {
-      "count": 5,
-      "avg_ping_ms": 1098.6
+      "count": 6,
+      "avg_ping_ms": 629.3
     },
     "KR": {
-      "count": 21,
-      "avg_ping_ms": 949.9
+      "count": 18,
+      "avg_ping_ms": 1048.2
     },
     "KZ": {
-      "count": 4,
-      "avg_ping_ms": 1162.5
+      "count": 3,
+      "avg_ping_ms": 1329.0
     },
     "LK": {
-      "count": 5,
-      "avg_ping_ms": 1103.8
+      "count": 6,
+      "avg_ping_ms": 727.8
     },
     "LT": {
-      "count": 12,
-      "avg_ping_ms": 804.5
+      "count": 9,
+      "avg_ping_ms": 346.8
     },
     "LU": {
-      "count": 7,
-      "avg_ping_ms": 619.9
+      "count": 8,
+      "avg_ping_ms": 302.8
     },
     "LV": {
-      "count": 7,
-      "avg_ping_ms": 647.7
+      "count": 6,
+      "avg_ping_ms": 280.3
     },
     "MD": {
       "count": 9,
-      "avg_ping_ms": 612.1
+      "avg_ping_ms": 281.2
     },
     "ME": {
-      "count": 1,
-      "avg_ping_ms": 500.0
+      "count": 3,
+      "avg_ping_ms": 929.0
     },
     "MX": {
       "count": 22,
-      "avg_ping_ms": 246.8
+      "avg_ping_ms": 250.7
     },
     "MY": {
-      "count": 4,
-      "avg_ping_ms": 936.2
+      "count": 5,
+      "avg_ping_ms": 1003.0
     },
     "NG": {
       "count": 4,
-      "avg_ping_ms": 1209.8
+      "avg_ping_ms": 875.0
     },
     "NL": {
-      "count": 209,
-      "avg_ping_ms": 565.4
+      "count": 196,
+      "avg_ping_ms": 382.4
     },
     "NO": {
-      "count": 10,
-      "avg_ping_ms": 739.1
+      "count": 11,
+      "avg_ping_ms": 590.2
     },
     "NP": {
       "count": 4,
-      "avg_ping_ms": 1111.0
+      "avg_ping_ms": 693.8
     },
     "NZ": {
-      "count": 6,
-      "avg_ping_ms": 1260.0
+      "count": 8,
+      "avg_ping_ms": 915.0
     },
     "PE": {
       "count": 5,
-      "avg_ping_ms": 885.2
+      "avg_ping_ms": 700.4
     },
     "PH": {
-      "count": 3,
-      "avg_ping_ms": 781.3
+      "count": 4,
+      "avg_ping_ms": 891.2
     },
     "PL": {
-      "count": 18,
-      "avg_ping_ms": 651.7
+      "count": 21,
+      "avg_ping_ms": 524.3
     },
     "PT": {
       "count": 8,
-      "avg_ping_ms": 838.1
+      "avg_ping_ms": 513.4
     },
     "RO": {
-      "count": 9,
-      "avg_ping_ms": 842.8
+      "count": 8,
+      "avg_ping_ms": 569.2
     },
     "RS": {
       "count": 6,
-      "avg_ping_ms": 770.8
+      "avg_ping_ms": 316.2
     },
     "RU": {
-      "count": 3,
-      "avg_ping_ms": 870.0
+      "count": 6,
+      "avg_ping_ms": 679.0
     },
     "SE": {
-      "count": 69,
-      "avg_ping_ms": 745.1
+      "count": 76,
+      "avg_ping_ms": 583.6
     },
     "SG": {
-      "count": 102,
-      "avg_ping_ms": 1020.0
+      "count": 107,
+      "avg_ping_ms": 887.9
     },
     "SK": {
       "count": 7,
-      "avg_ping_ms": 787.3
+      "avg_ping_ms": 602.9
     },
     "TH": {
-      "count": 1,
-      "avg_ping_ms": 1216.0
+      "count": 3,
+      "avg_ping_ms": 1304.3
     },
     "TJ": {
       "count": 7,
-      "avg_ping_ms": 555.3
+      "avg_ping_ms": 297.4
     },
     "TM": {
       "count": 6,
-      "avg_ping_ms": 501.3
+      "avg_ping_ms": 309.3
     },
     "TR": {
-      "count": 9,
-      "avg_ping_ms": 835.4
+      "count": 8,
+      "avg_ping_ms": 654.0
     },
     "TW": {
-      "count": 11,
-      "avg_ping_ms": 784.3
+      "count": 7,
+      "avg_ping_ms": 562.1
     },
     "UA": {
       "count": 5,
-      "avg_ping_ms": 720.4
+      "avg_ping_ms": 626.4
     },
     "US": {
-      "count": 1555,
-      "avg_ping_ms": 305.9
+      "count": 1539,
+      "avg_ping_ms": 220.6
     },
     "VN": {
       "count": 2,
-      "avg_ping_ms": 865.0
+      "avg_ping_ms": 690.0
     },
     "XX": {
-      "count": 43,
-      "avg_ping_ms": 499.0
+      "count": 78,
+      "avg_ping_ms": 539.1
     },
     "ZA": {
-      "count": 7,
-      "avg_ping_ms": 1305.3
+      "count": 8,
+      "avg_ping_ms": 1101.8
     }
   }
 }
